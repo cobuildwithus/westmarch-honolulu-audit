@@ -1,0 +1,12 @@
+{
+  "slug": "honolulu-audit",
+  "nodeId": "honolulu-audit",
+  "title": "Honolulu spending audit",
+  "shortLabel": "Honolulu audit",
+  "question": "Where does Honolulu's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-honolulu-audit",
+  "benchmarkToolsSha": null
+}
